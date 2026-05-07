@@ -1,0 +1,7 @@
+event_id,user_id,event_type,created_at
+ev_001,1,app_open,2024-05-01 20:00
+ev_002,1,sleep_tip_viewed,2024-05-01 20:03
+ev_003,2,app_open,2024-05-01 21:00
+ev_003,2,app_open,2024-05-01 21:00
+ev_004,3,app_open,2024-05-02 19:00
+ev_005,3,app_open,2024-05-02 19:00

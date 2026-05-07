@@ -1,0 +1,6 @@
+user_id,name,country,signup_date,plan
+1,Mar,IL,2024-05-01,premium
+2,Noa,IL,2024-05-01,free
+3,Amit,US,2024-05-02,premium
+4,Lina,DE,2024-05-02,free
+5,Tom,UK,2024-05-03,premium

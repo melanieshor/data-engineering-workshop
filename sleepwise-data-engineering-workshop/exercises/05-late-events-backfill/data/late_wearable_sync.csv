@@ -1,0 +1,3 @@
+log_id,user_id,sleep_start,sleep_end,source,arrived_at
+late_001,3,2024-05-02 23:50,2024-05-03 06:20,wearable,2024-05-06 09:00
+late_002,5,2024-05-03 23:30,2024-05-04 07:15,wearable,2024-05-06 09:05

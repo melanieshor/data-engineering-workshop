@@ -1,0 +1,10 @@
+event_id,reminder_id,user_id,event_type,device_type,created_at
+re_001,r_001,1,sent,ios,2024-05-01 21:30
+re_002,r_001,1,opened,ios,2024-05-01 21:35
+re_003,r_002,2,sent,android,2024-05-01 21:00
+re_004,r_003,3,sent,ios,2024-05-01 22:00
+re_005,r_003,3,opened,ios,2024-05-01 22:05
+re_006,r_004,4,sent,web,2024-05-02 21:15
+re_007,r_005,5,sent,android,2024-05-02 21:30
+re_008,r_005,5,opened,android,2024-05-02 21:45
+re_008,r_005,5,opened,android,2024-05-02 21:45
